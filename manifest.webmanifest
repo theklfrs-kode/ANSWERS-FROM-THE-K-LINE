@@ -1,0 +1,9 @@
+{
+  "name": "ANSWERS FROM THE K-LINE",
+  "short_name": "K-ANSWERS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#100805",
+  "theme_color": "#ff5a00",
+  "icons": []
+}
